@@ -1,0 +1,6 @@
+2025-07-30 10:43:49: Export started
+2025-07-30 10:43:49: Query received
+2025-07-30 10:43:54: Total rows to export: 5000
+2025-07-30 10:43:54: Starting row processing
+2025-07-30 10:43:54: Processing row ID: 41430912
+2025-07-30 10:43:54: Processing row ID: 41430905
